@@ -2,15 +2,17 @@
 title: "Will the UK Pet Passport Return in 2027?"
 description: "A factual look at the planned return of multi-use pet passports and what UK pet owners should use for EU travel now."
 pubDate: "2026-06-26"
-updatedDate: "2026-07-24"
+updatedDate: "2026-12-01"
 image: "/images/blog/uk-pet-passport-return-2027.jpg"
 imageAlt: "Pet travel documents and a navy passport-style booklet on a desk with a dog and cat nearby."
 category: "Pet Passport Updates"
 ---
 
-Many UK pet owners still ask whether the UK pet passport will return in 2027. The UK and EU have agreed to work towards arrangements that would make pet travel easier, including a multi-use pet passport for travel to the EU, but the scheme has not yet replaced the current AHC rules.
+> **Official update, 20 November 2026:** DEFRA now says multiuse pet passports are planned for travel from Great Britain to the EU from **1 March 2028**, subject to UK and EU procedures. They cannot be obtained yet and current AHC rules still apply. Read our new guide to [what the March 2028 UK pet-passport announcement means for owners](/posts/uk-pet-passports-planned-march-2028/).
 
-As of 23 July 2026, the practical answer is simple: if you live in Great Britain and want to take a dog, cat or ferret to an EU country, plan around the current GOV.UK rules rather than relying on a future scheme.
+Many UK pet owners still ask whether the UK pet passport will return in 2027. We now know that 2027 is expected to bring further application guidance, while the passport itself is planned for use from 1 March 2028.
+
+As of 1 December 2026, the practical answer is simple: if you live in Great Britain and want to take a dog, cat or ferret to an EU country before the new scheme begins, plan around the current GOV.UK rules and obtain the document required for your actual travel date.
 
 An active UK Parliament petition is also asking the Government to seek agreement for UK residents to use valid EU pet passports again. Read our separate guide to the [2026 pet passport petition, what it requests and what it does not change](/posts/pet-passport-petition-2026/).
 
@@ -26,11 +28,11 @@ GOV.UK published updated guidance in 2026 explaining that Great Britain resident
 
 That matters for owners who previously used an EU-issued pet passport to avoid getting a new AHC for each trip.
 
-## Are multi-use pet passports agreed?
+## Are multi-use pet passports now agreed?
 
-In written parliamentary answers, the government has said the UK and EU agreed to work towards a common Sanitary and Phytosanitary Area after the UK-EU Leaders' Summit on 19 May 2025. The government also said this would mean pet owners will be able to get a multi-use pet passport valid for travel to the EU instead of getting an AHC for each trip.
+DEFRA now says pet owners will be able to get a multiuse pet passport valid for EU travel from 1 March 2028, subject to UK and EU procedures. This is part of the planned UK–EU Sanitary and Phytosanitary Agreement.
 
-That is different from saying the new passport is already available. Until GOV.UK publishes the new process, eligibility and start date, GB residents should continue to use the current animal health certificate route for EU travel.
+That is different from saying the new passport is already available. DEFRA says it cannot be obtained yet and promises further details about how to get one during 2027. Until the new system is operational, GB residents should continue to use the current animal health certificate route for EU travel.
 
 ## What should pet owners do now?
 
@@ -42,12 +44,12 @@ Until official rules change, the safest planning steps are:
 4. Leave enough time for rabies vaccination waiting periods and AHC appointments.
 5. Check the return rules for bringing your pet back to Great Britain.
 
-## Could the rules change by 2027?
+## What is expected to happen in 2027?
 
-Pet travel rules can change, but travel plans should be based on rules that are currently in force. The UK-EU direction of travel is towards a cheaper, easier, multi-use document, but implementation and timing remain unresolved.
+DEFRA says further information on how to obtain the multiuse passport will be provided during 2027. That guidance should answer practical questions about eligibility, issuers, cost, validity and how existing veterinary records will be handled.
 
-The best source remains GOV.UK. If a UK pet passport return is announced, GOV.UK should publish updated instructions explaining who can use it, where it is valid and what vets need to issue.
+Travel plans should still be based on the rules in force for the journey. The best source remains GOV.UK, and owners should not assume they can use the future passport until the application process has opened and the document is valid.
 
 ## Source
 
-This guide is based on GOV.UK guidance: [Taking your pet dog, cat or ferret abroad](https://www.gov.uk/taking-your-pet-abroad), [New EU rules for pet travel for GB residents](https://www.gov.uk/government/news/new-eu-rules-for-pet-travel-for-gb-residents), [Bringing your pet dog, cat or ferret to Great Britain](https://www.gov.uk/bring-pet-to-great-britain) and the parliamentary answer on [Pet Travel Scheme: UK Relations with EU](https://questions-statements.parliament.uk/written-questions/detail/2026-05-14/1541/).
+This guide is based on GOV.UK guidance: [Pet animals—preparing for changes](https://www.gov.uk/guidance/pet-animals-preparing-for-changes), [Taking your pet dog, cat or ferret abroad](https://www.gov.uk/taking-your-pet-abroad), [New EU rules for pet travel for GB residents](https://www.gov.uk/government/news/new-eu-rules-for-pet-travel-for-gb-residents), [Bringing your pet dog, cat or ferret to Great Britain](https://www.gov.uk/bring-pet-to-great-britain) and the parliamentary answer on [Pet Travel Scheme: UK Relations with EU](https://questions-statements.parliament.uk/written-questions/detail/2026-05-14/1541/).
